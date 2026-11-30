@@ -17,56 +17,56 @@ export type BoardData = {
 
 export const initialData: BoardData = {
   columns: [
-    { id: "col-backlog", title: "Backlog", cardIds: ["card-1", "card-2"] },
-    { id: "col-discovery", title: "Discovery", cardIds: ["card-3"] },
+    { id: "col-backlog", title: "Pendientes", cardIds: ["card-1", "card-2"] },
+    { id: "col-discovery", title: "Descubrimiento", cardIds: ["card-3"] },
     {
       id: "col-progress",
-      title: "In Progress",
+      title: "En curso",
       cardIds: ["card-4", "card-5"],
     },
-    { id: "col-review", title: "Review", cardIds: ["card-6"] },
-    { id: "col-done", title: "Done", cardIds: ["card-7", "card-8"] },
+    { id: "col-review", title: "Revisión", cardIds: ["card-6"] },
+    { id: "col-done", title: "Completadas", cardIds: ["card-7", "card-8"] },
   ],
   cards: {
     "card-1": {
       id: "card-1",
-      title: "Align roadmap themes",
-      details: "Draft quarterly themes with impact statements and metrics.",
+      title: "Alinear temas de la hoja de ruta",
+      details: "Redactar temas trimestrales con declaraciones de impacto y métricas.",
     },
     "card-2": {
       id: "card-2",
-      title: "Gather customer signals",
-      details: "Review support tags, sales notes, and churn feedback.",
+      title: "Recopilar señales de clientes",
+      details: "Revisar etiquetas de soporte, notas comerciales y comentarios de abandono.",
     },
     "card-3": {
       id: "card-3",
-      title: "Prototype analytics view",
-      details: "Sketch initial dashboard layout and key drill-downs.",
+      title: "Crear prototipo de analítica",
+      details: "Esbozar el diseño inicial del panel y los principales desgloses.",
     },
     "card-4": {
       id: "card-4",
-      title: "Refine status language",
-      details: "Standardize column labels and tone across the board.",
+      title: "Afinar el lenguaje de estados",
+      details: "Estandarizar las etiquetas y el tono de las columnas.",
     },
     "card-5": {
       id: "card-5",
-      title: "Design card layout",
-      details: "Add hierarchy and spacing for scanning dense lists.",
+      title: "Diseñar la tarjeta",
+      details: "Añadir jerarquía y espaciado para listas densas.",
     },
     "card-6": {
       id: "card-6",
-      title: "QA micro-interactions",
-      details: "Verify hover, focus, and loading states.",
+      title: "Probar microinteracciones",
+      details: "Verificar estados de pasar el cursor, foco y carga.",
     },
     "card-7": {
       id: "card-7",
-      title: "Ship marketing page",
-      details: "Final copy approved and asset pack delivered.",
+      title: "Publicar página de marketing",
+      details: "Texto final aprobado y paquete de recursos entregado.",
     },
     "card-8": {
       id: "card-8",
-      title: "Close onboarding sprint",
-      details: "Document release notes and share internally.",
+      title: "Cerrar sprint de incorporación",
+      details: "Documentar las novedades y compartirlas internamente.",
     },
   },
 };

@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kanban-board",
+  "title": "Kanban Board",
+  "type": "object",
+  "examples": [
+    {
+      "id": "board-user",
+      "columns": [
+        {
+          "id": "col-backlog",
+          "title": "Pendientes",
+          "position": 0,
+          "cardIds": ["card-1", "card-2"]
+        },
+        {
+          "id": "col-done",
+          "title": "Completadas",
+          "position": 4,
+          "cardIds": ["card-7"]
+        }
+      ],
+      "cards": {
+        "card-1": {
+          "id": "card-1",
+          "title": "Alinear temas de la hoja de ruta",
+          "details": "Redactar temas trimestrales."
+        },
+        "card-2": {
+          "id": "card-2",
+          "title": "Recopilar señales de clientes",
+          "details": "Revisar soporte y notas comerciales."
+        },
+        "card-7": {
+          "id": "card-7",
+          "title": "Publicar página de marketing",
+          "details": "Texto final y recursos entregados."
+        }
+      }
+    }
+  ],
+  "required": ["id", "columns", "cards"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "columns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "position", "cardIds"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "position": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "cardIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "cards": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["id", "title", "details"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "details": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
